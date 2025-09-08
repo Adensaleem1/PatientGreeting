@@ -1,0 +1,14 @@
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\bin\Debug\net9.0\PatientGreeting.exe
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\bin\Debug\net9.0\PatientGreeting.deps.json
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\bin\Debug\net9.0\PatientGreeting.runtimeconfig.json
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\bin\Debug\net9.0\PatientGreeting.dll
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\bin\Debug\net9.0\PatientGreeting.pdb
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\PatientGreeting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\PatientGreeting.AssemblyInfoInputs.cache
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\PatientGreeting.AssemblyInfo.cs
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\PatientGreeting.csproj.CoreCompileInputs.cache
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\PatientGreeting.dll
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\refint\PatientGreeting.dll
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\PatientGreeting.pdb
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\PatientGreeting.genruntimeconfig.cache
+C:\Users\sda\OneDrive\Desktop\Aden\PatientGreeting\obj\Debug\net9.0\ref\PatientGreeting.dll
